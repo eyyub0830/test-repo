@@ -1,6 +1,2 @@
-<<<<<<< HEAD
-Change from feature branch
-=======
-Change from main
-Change from feature branch
->>>>>>> 40e4edc97d16a4a64f8f17aeaf409438e5faf4e0
+Message from main branch
+Message from feature branch
